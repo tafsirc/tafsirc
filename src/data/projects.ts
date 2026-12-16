@@ -18,7 +18,7 @@ export const projects: Project[] = [
     slug: "standard-insights",
     title: "Standard Insights",
     description:
-      "AI-assisted survey creation, research reports, and contextual chatbots.",
+      "I built tools that let researchers draft surveys in plain language, generate reports, and ask follow-up questions about their data.",
     overview:
       "A consumer research and survey platform bringing survey management, AI-assisted reports, and contextual chatbots into a single research workflow.",
     technologies: [
@@ -57,7 +57,7 @@ export const projects: Project[] = [
     slug: "kdf-corporation",
     title: "KDF Corporation ERP",
     description:
-      "Custom operations, accounting, and project management software.",
+      "I built an ERP so project managers and accountants can trace an expense from the original purchase through approval to the ledger.",
     overview:
       "A custom ERP connecting project operations with finance: procurement, vendors, staff advances, expenses, payroll, and management reporting.",
     technologies: ["React", "TypeScript", "Hono", "Turso", "SQLite"],
@@ -81,7 +81,7 @@ export const projects: Project[] = [
     slug: "eujobsconnect",
     title: "EUJobsConnect",
     description:
-      "Staffing requests, private candidate matching, and employer portals.",
+      "I built a staffing platform where employers request workers and recruiters match them with candidates from a private pool.",
     overview:
       "A staffing platform connecting employers with a private worker pool through separate employer, worker, and admin portals.",
     technologies: [
@@ -110,7 +110,8 @@ export const projects: Project[] = [
   {
     slug: "delegends-commerce",
     title: "De Legends E-commerce",
-    description: "Custom storefront, Stripe checkout, and order management.",
+    description:
+      "I built the storefront, Stripe checkout, and dashboard the team uses to manage orders.",
     overview:
       "A custom e-commerce platform connecting a Next.js storefront with Express/TypeScript APIs, PostgreSQL, and an admin dashboard for store operations.",
     technologies: [
@@ -141,7 +142,7 @@ export const projects: Project[] = [
     slug: "delegends-barbershop",
     title: "De Legends Barbershop",
     description:
-      "Salon booking, multi-location calendars, and staff operations.",
+      "I built a booking system that lets customers reschedule a haircut and staff manage calendars across multiple locations.",
     overview:
       "A custom salon booking platform with a Next.js customer website, React admin dashboard, React Native app, and TypeScript/PostgreSQL backend.",
     technologies: [
@@ -177,7 +178,7 @@ export const projects: Project[] = [
       "Clubs can log match events, generate graphics, and schedule social publishing from one workspace.",
     title: "Visual Source",
     description:
-      "Real-time soccer match operations and social graphic automation.",
+      "I built a tool that turns live soccer match events into branded graphics that clubs can schedule for social media.",
     overview:
       "Visual Source is a multi-tenant platform for soccer clubs to manage matchday operations, generate dynamic graphics, and automate social media posting. Built as a production Turborepo monorepo with containerized deployment.",
     technologies: [
@@ -207,7 +208,8 @@ export const projects: Project[] = [
   {
     slug: "everything-green",
     title: "Everything Green",
-    description: "Digital sustainability and SEO platform.",
+    description:
+      "I built tools to help teams measure their website’s environmental impact and get AI suggestions for improving search rankings.",
     overview:
       "Everything Green helps businesses measure digital sustainability and improve SEO performance. Built on NestJS and Next.js, with a RAG chatbot, AI-driven SEO recommendations, subscription billing, and interactive data visualizations.",
     technologies: [
@@ -234,7 +236,8 @@ export const projects: Project[] = [
   {
     slug: "career-dock",
     title: "Career Dock",
-    description: "A modern job tracking application.",
+    description:
+      "I built a job tracker that uses a job description to tailor a résumé, cover letter, and LinkedIn profile.",
     overview:
       "Career Dock is a job application tracker with AI-powered resume, LinkedIn, and cover letter generation using Gemini prompt-chaining workflows.",
     technologies: [
@@ -256,9 +259,10 @@ export const projects: Project[] = [
   {
     slug: "baby-care-store",
     title: "Baby Care Store",
-    description: "An ecommerce web application for baby care accessories.",
+    description:
+      "I built an online store where parents can shop for baby care products and track their orders.",
     overview:
-      "Baby Care Store is a full-featured ecommerce platform designed for baby care products and accessories. It provides a smooth shopping experience with product browsing, cart management, and checkout functionality. The platform includes separate dashboards for customers to track orders and for administrators to manage products, users, and order statuses.",
+      "Customers can browse products, manage a cart, check out, and track orders in their dashboard. Store administrators use a separate dashboard to manage products, users, and order statuses.",
     technologies: [
       "Next.js",
       "React",
@@ -280,9 +284,10 @@ export const projects: Project[] = [
   {
     slug: "bake-n-treat",
     title: "Bake N Treat",
-    description: "A bakery ecommerce website for delicious treats.",
+    description:
+      "I built a bakery storefront where customers can browse baked goods and pay with Stripe.",
     overview:
-      "Bake N Treat is a visually appealing bakery ecommerce platform that enables customers to browse and purchase baked goods online. The application features a complete shopping experience with Stripe payment integration, user authentication through NextAuth.js, and a responsive design that showcases bakery products beautifully across all devices.",
+      "I designed the catalog for phones and desktops, integrated NextAuth.js for sign-in, and used Stripe for checkout.",
     technologies: [
       "Next.js",
       "React",
@@ -304,9 +309,10 @@ export const projects: Project[] = [
   {
     slug: "legal-fist-exam",
     title: "Legal Fist Exam",
-    description: "A MCQ based exam taking web application for law students.",
+    description:
+      "I built a practice exam platform where law students can take timed tests and see their scores immediately.",
     overview:
-      "Legal Fist Exam is a specialized MCQ examination platform built for law students preparing for legal exams. The application supports timed exams with instant result display and comprehensive report cards for exam history. Deployed on DigitalOcean with Ubuntu, the platform has served over 440 students who have taken exams more than 3,000 times.",
+      "Legal Fist Exam is a specialized MCQ examination platform built for law students preparing for legal exams. The application supports timed exams with instant result display and comprehensive report cards for exam history. Deployed on DigitalOcean with Ubuntu, the platform has served around 440 students who have taken exams more than 3,000 times.",
     technologies: [
       "Next.js",
       "React",
@@ -317,7 +323,7 @@ export const projects: Project[] = [
       "Ubuntu",
     ],
     features: [
-      "Implemented an MCQ exam feature with a timer, instant result display, and a report card for exam history. Where almost 440 students gave exams over 3000 times.",
+      "Built timed multiple-choice exams with instant scores and a report card showing past results.",
       "Deployed the application on Digital Ocean with an Ubuntu server, integrated with GitHub for continuous integration and deployment.",
     ],
     github: "",

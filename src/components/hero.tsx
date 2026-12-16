@@ -6,26 +6,35 @@ export function Hero() {
       <div>
         <h1>Hey, I’m Tafsir.</h1>
         <p className="positioning">
-          I turn business problems into software that scales.
+          applied AI, backends, and distributed systems.
         </p>
         <p className="hero-copy">
-          I’m a full-stack software engineer and solutions architect
-          specializing in{" "}
-          <a className="inline-link" href="#projects">
-            applied AI
-          </a>{" "}
-          and{" "}
-          <a className="inline-link" href="#experience">
-            backend systems
+          I’m a full-stack software engineer and solutions architect. At{" "}
+          <a className="inline-link" href="/projects/standard-insights">
+            Standard Insights
           </a>
-          . I work with teams to understand where a process breaks down, then
-          build the software to fix it.
+          , I help researchers turn questions into surveys and survey responses
+          into reports.
         </p>
         <p className="hero-copy">
-          Since 2022, I’ve built web applications for research, sports,
-          staffing, e-commerce, and business operations. I work across the
-          stack, from the first interface to the APIs, databases, and
-          deployment.
+          Most of my work happens behind the scenes. I build the workers that
+          import survey data, the AI agents that help write questions, and the
+          systems that keep a report moving when a model call fails.
+        </p>
+        <p className="hero-copy">
+          I’ve been building software since 2022. I started with{" "}
+          <a className="inline-link" href="/projects/legal-fist-exam">
+            practice exams for law students
+          </a>
+          . Since then, I’ve worked on everything from{" "}
+          <a className="inline-link" href="/projects/visual-source">
+            matchday graphics for soccer clubs
+          </a>{" "}
+          to{" "}
+          <a className="inline-link" href="/projects/kdf-corporation">
+            accounting software
+          </a>
+          .
         </p>
         <div className="hero-links">
           <a className="text-link blue" href="#experience">
@@ -53,8 +62,8 @@ export function Hero() {
         <p className="now-title">{siteConfig.role}</p>
         <p className="now-meta">Standard Insights · Remote / New York</p>
         <p className="note-copy">
-          I build AI research tools that turn survey data into reports, using
-          durable background jobs, idempotent data pipelines, and AI agents.
+          I split report generation into 32 background functions so a failed
+          step can run again without restarting the entire report.
         </p>
         <p className="note-copy">
           Open to opportunities ·{" "}

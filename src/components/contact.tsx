@@ -25,7 +25,8 @@ export function Contact() {
         {/* Contact info sidebar */}
         <div>
           <p className="text-muted-foreground text-sm font-sans italic mb-6">
-            Open to collaborations, contracts, and interesting conversations.
+            I’m open to contract work and collaborations. Tell me what you’re
+            building and where you’re stuck.
           </p>
 
           <div className="space-y-4 mb-8">

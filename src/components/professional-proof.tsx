@@ -5,7 +5,7 @@ const contributions = [
     name: "Formbricks",
     status: "4 merged pull requests",
     description:
-      "Fixed a notification-switch crash, browser compatibility, native language names, and outdated documentation.",
+      "I fixed a crash when toggling notifications, improved browser compatibility, corrected how language names appear in their native languages, and updated the docs.",
     links: [
       {
         label: "Crash prevention",
@@ -29,7 +29,7 @@ const contributions = [
     name: "Dub",
     status: "Submitted pull request",
     description:
-      "Prepared a mobile layout fix to prevent workspace slug prefixes from overflowing the creation form.",
+      "I submitted a fix to keep long workspace URL prefixes inside the form on mobile.",
     links: [
       {
         label: "View contribution",
@@ -41,7 +41,7 @@ const contributions = [
     name: "Better T Stack",
     status: "Submitted pull request",
     description:
-      "Prepared a fix for Convex client configuration in Better Auth templates, including regression tests.",
+      "I submitted a fix for the Convex client setup in Better Auth templates and added regression tests.",
     links: [
       {
         label: "View contribution",

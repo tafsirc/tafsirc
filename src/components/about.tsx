@@ -32,38 +32,36 @@ export function About() {
       </div>
       <div>
         <p className="statement">
-          I start with the business constraint. What needs to happen, who
-          depends on it, and what should the system do when something fails?
+          I like to start by asking someone to walk me through a normal day at
+          work.
         </p>
         <p className="how-copy">
-          I build complete web applications with TypeScript, React, Next.js, and
-          Node.js, from responsive interfaces to APIs, databases, and
-          deployment. Since 2022, I have worked on examination tools, AI
-          research workflows, and custom platforms that connect a customer
-          experience with business operations.
+          Take{" "}
+          <a className="inline-link" href="/projects/delegends-barbershop">
+            De Legends Barbershop
+          </a>
+          . A customer wants to book a haircut. The receptionist needs to know
+          which barber is free, at which location, and what happens to that slot
+          if the customer changes their plans.
         </p>
         <p className="how-copy">
-          At Standard Insights, I architect multi-phase AI pipelines using
-          durable Inngest functions, own distributed worker microservices across
-          multiple queue types, and build REST APIs that handle real production
-          load. Before that, at HJ Animation Shop, I built Aximus — an
-          autonomous AI customer support platform powered by RAG and
-          tool-calling agents.
+          That’s where I like working across the stack. I can follow the same
+          appointment from the customer’s phone to the receptionist’s calendar,
+          through checkout, and into the payroll report.
         </p>
         <p className="how-copy">
-          Earlier, at Legal Fist, I built and deployed an online examination
-          platform with timed tests, automatic scoring, and student and admin
-          dashboards. I also contribute fixes and documentation to open-source
-          projects. I hold a Bachelor of Science in Computer Science from the
-          University of the People (CGPA 3.67), and carry software engineering
-          certifications from IBM, Meta, and AWS.
+          On the backend, I spend a lot of time thinking about what can go
+          wrong. At Standard Insights, for example, a worker might process the
+          same spreadsheet twice. I built the import so a retry won’t duplicate
+          the data.
         </p>
-
-        <div className="pull-quote mt-8">
-          &ldquo;I architect systems that run when you sleep — multi-LLM
-          pipelines, distributed workers, and APIs that scale without
-          drama.&rdquo;
-        </div>
+        <p className="how-copy">
+          I also contribute{" "}
+          <a className="inline-link" href="#contributions">
+            fixes and documentation
+          </a>{" "}
+          to open-source projects.
+        </p>
       </div>
     </section>
   );
