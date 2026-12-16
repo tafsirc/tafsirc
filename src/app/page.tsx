@@ -18,15 +18,15 @@ export const metadata = createMetadata({
 
 export default function Home() {
   return (
-    <div className="container mx-auto px-4">
+    <div className="notebook">
       <Hero />
-      <About />
       <Experience />
+      <Education />
       <Projects />
+      <About />
       <ProfessionalProof />
       <LeetCode />
       <Skills />
-      <Education />
       <Contact />
     </div>
   );

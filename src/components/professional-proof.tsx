@@ -53,15 +53,11 @@ const contributions = [
 
 export function ProfessionalProof() {
   return (
-    <section id="contributions" className="py-16 max-w-5xl mx-auto px-4">
-      <div className="section-rule">
-        <span className="section-tag shrink-0">
-          Open Source & Client Feedback
-        </span>
-      </div>
-      <div className="grid md:grid-cols-3 gap-px bg-border">
+    <section id="contributions" className="wrap content selected">
+      <h2 className="mb-8">Open Source & Client Feedback</h2>
+      <div className="grid md:grid-cols-3 gap-8">
         {contributions.map((item) => (
-          <article key={item.name} className="bg-background p-6">
+          <article key={item.name} className="border-t pt-5">
             <p className="dateline mb-2">{item.status}</p>
             <h3 className="font-serif text-xl font-bold mb-3">{item.name}</h3>
             <p className="text-sm text-muted-foreground leading-relaxed mb-4">

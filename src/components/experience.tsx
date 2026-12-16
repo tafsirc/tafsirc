@@ -10,11 +10,12 @@ export function Experience() {
       current: true,
       lede: "Architecting durable AI pipelines and distributed worker systems for a data intelligence platform serving global enterprise clients.",
       responsibilities: [
-        "Architected a multi-phase, multi-LLM AI report generation pipeline built as durable Inngest functions with retries and concurrency control, replacing one-shot API calls with background jobs.",
-        "Owned a distributed worker microservice for AI workloads across multiple queue types, including an idempotent Excel/CSV ingestion pipeline with Gemini schema analysis and S3 I/O.",
-        "Built an AI-powered Survey Builder Agent with Zod schema validation against Gemini structured output for natural-language survey management.",
-        "Built REST APIs in Express.js with MongoDB and Redis; implemented JWT auth, RBAC, and Google OAuth2 for Google Sheets and Slack integrations.",
-        "Containerized production services with Docker, GitHub Actions CI/CD, and deployments on AWS ECS and Railway.",
+        "Built survey and report interfaces in Next.js/React, Node.js/Express REST APIs, and MongoDB/Redis database workflows for a consumer research platform serving global enterprise clients; owned features through deployment.",
+        "Architected a multi-phase, multi-LLM AI report generation pipeline, replacing one-shot API calls with 32 durable Inngest functions with retries, concurrency controls, and failure handling.",
+        "Built an AI-powered Survey Builder Agent with Gemini structured output and Zod schema validation for natural-language survey management.",
+        "Owned a distributed worker microservice across 10+ BullMQ/Redis queue types, including an idempotent Excel/CSV ingestion pipeline with Gemini schema analysis and S3 I/O.",
+        "Implemented JWT auth, RBAC, and Google OAuth2 for Google Sheets and Slack integrations.",
+        "Containerized three production services with Docker and GitHub Actions CI/CD; deployed on AWS ECS and Railway and supported production troubleshooting.",
       ],
       tags: [
         "Inngest",
@@ -34,9 +35,9 @@ export function Experience() {
       current: false,
       lede: "Built an autonomous AI customer support platform and a suite of multi-tenant SaaS products for a UK-based creative agency.",
       responsibilities: [
-        "Built autonomous AI customer support platform (Aximus) using Vercel AI SDK — engineered an agent with dynamic tool calling and a keyword-scoring RAG engine without an embedding API, with HMAC-SHA256 Meta webhook ingestion and atomic DB idempotency locks.",
-        "Architected multi-tenant SaaS platforms in Next.js and Drizzle ORM, including a floating-point-free commission math engine, custom binary JPEG/PNG metadata parser for AI portrait editing, randomized exam engine with practical video submission grading, and a headless CMS (Parocia) with RSC, dynamic sitemap/JSON-LD, and UUID-hashed file storage.",
-        "Integrated Better Auth with RBAC, 6-digit OTP 2FA, and session revocation; wired SumUp and UddoktaPay v2 payment flows, and serverless jsPDF routes with font-scaling for dynamic certificate generation.",
+        "Built Aximus, an autonomous AI customer support platform in Next.js and TypeScript using the Vercel AI SDK — engineered an agent with dynamic tool calling and a keyword-scoring RAG engine without an embedding API, with HMAC-SHA256 Meta webhook validation and atomic database idempotency locks.",
+        "Architected multi-tenant SaaS platforms in Next.js and Drizzle ORM, including a floating-point-free commission math engine, a custom binary JPEG/PNG metadata parser for AI portrait editing, a randomized exam engine with practical video submission grading, and the Parocia headless CMS with RSC, dynamic sitemap/JSON-LD, and UUID-hashed file storage.",
+        "Integrated Better Auth with RBAC, 6-digit OTP 2FA, and session revocation; wired SumUp and UddoktaPay v2 payment flows and serverless jsPDF routes with font-scaling for dynamic certificate generation, alongside responsive interfaces and reusable components.",
       ],
       tags: ["Next.js", "Vercel AI SDK", "RAG", "Drizzle ORM", "Better Auth"],
     },
@@ -48,97 +49,48 @@ export function Experience() {
       current: false,
       lede: "Built and deployed an online examination platform for law students, covering the frontend, backend, and server deployment.",
       responsibilities: [
-        "Developed timed exams, automatic scoring, question management, and exam-history reports.",
-        "Built responsive student and admin dashboards using Next.js, React, and Tailwind CSS.",
-        "Deployed the application on DigitalOcean and resolved issues across the application and server.",
+        "Built an online examination platform for law students with timed exams, automatic scoring, question management, and exam-history reports.",
+        "Built responsive student and admin dashboards using Next.js, React, TypeScript, and Tailwind CSS.",
+        "Deployed the application on DigitalOcean and resolved issues across the frontend, backend, and server.",
       ],
       tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "DigitalOcean"],
     },
   ];
 
   return (
-    <section id="experience" className="py-16 max-w-5xl mx-auto px-4">
-      <div className="section-rule">
-        <span className="section-tag shrink-0">Professional Experience</span>
-      </div>
+    <section id="experience" className="wrap content experience">
+      <h2>Professional Experience</h2>
 
-      <div className="space-y-0 divide-y divide-border">
+      <div className="ledger">
         {experiences.map((exp) => (
           <div
+            className="experience-item"
             key={`${exp.company}-${exp.position}`}
-            className="py-10 grid md:grid-cols-3 gap-8"
           >
-            {/* Left — dateline metadata */}
-            <div className="md:col-span-1">
-              <div className="flex items-center gap-2 mb-2">
-                {exp.current && (
-                  <span
-                    className="flex items-center gap-1.5 text-[0.65rem] tracking-widest uppercase font-bold font-sans"
-                    style={{ color: "#34d399" }}
-                  >
-                    <span
-                      className="w-1.5 h-1.5 rounded-full animate-pulse"
-                      style={{ backgroundColor: "#34d399" }}
-                    />
-                    Current
-                  </span>
-                )}
-              </div>
-              <h3 className="font-serif text-2xl font-bold text-foreground leading-tight mb-1">
-                {exp.company}
-              </h3>
-              <p
-                className="text-sm font-semibold font-sans mb-3"
-                style={{ color: "#34d399" }}
-              >
-                {exp.position}
-              </p>
-              <p className="dateline mb-1">{exp.duration}</p>
-              <p className="dateline">{exp.location}</p>
-
-              {/* Tags */}
-              <div className="flex flex-wrap gap-1.5 mt-5">
-                {exp.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className="text-[0.65rem] tracking-wide uppercase border border-border px-2 py-0.5 text-muted-foreground font-sans"
-                  >
-                    {tag}
-                  </span>
-                ))}
-              </div>
+            <div className="experience-head">
+              <span className="role">
+                {exp.company} — {exp.position}
+              </span>
+              <span className="date">{exp.duration}</span>
             </div>
 
-            {/* Right — role details */}
-            <div className="md:col-span-2 column-rule pl-8">
-              {/* Deck / lede */}
-              <p className="font-serif text-lg italic text-foreground/80 leading-relaxed mb-5 border-b border-border pb-5">
-                {exp.lede}
-              </p>
-
-              {/* Responsibilities */}
-              <ul className="space-y-3">
-                {exp.responsibilities.map((resp, idx) => (
-                  <li
-                    key={resp}
-                    className="flex gap-3 text-[0.9rem] text-muted-foreground leading-relaxed font-sans"
-                  >
-                    <span
-                      className="font-serif font-bold mt-0.5 shrink-0"
-                      style={{ color: "#34d399" }}
-                    >
-                      {String(idx + 1).padStart(2, "0")}.
-                    </span>
-                    {resp}
-                  </li>
-                ))}
-              </ul>
+            <div className="now-meta">
+              {exp.location}
+              {exp.current && <span className="index"> · Current</span>}
             </div>
+
+            <p className="note-copy">{exp.lede}</p>
+
+            <ul className="experience-points">
+              {exp.responsibilities.map((resp) => (
+                <li key={resp}>{resp}</li>
+              ))}
+            </ul>
+
+            <div className="stack">{exp.tags.join(" · ")}</div>
           </div>
         ))}
       </div>
-
-      <div className="border-t border-foreground/10 mt-4" />
     </section>
   );
 }

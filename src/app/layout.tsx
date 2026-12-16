@@ -1,5 +1,8 @@
 import type { Metadata } from "next";
-import { Inter, Playfair_Display } from "next/font/google";
+import "@fontsource-variable/literata";
+import "@fontsource-variable/literata/wght-italic.css";
+import "@fontsource-variable/manrope";
+import "@fontsource-variable/jetbrains-mono";
 import Script from "next/script";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
@@ -10,20 +13,6 @@ import ScrollTracker from "@/components/scroll-tracker";
 import { ThemeProvider } from "@/components/theme-provider";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
-
-const inter = Inter({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-inter",
-});
-
-const playfair = Playfair_Display({
-  weight: ["400", "700", "900"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-playfair",
-});
 
 export const metadata: Metadata = {
   ...createMetadata({
@@ -95,9 +84,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body
-        className={`${inter.variable} ${playfair.variable} ${inter.className}`}
-      >
+      <body>
         {/* biome-ignore lint/security/noDangerouslySetInnerHtml: applies the saved color theme before paint to prevent flashing */}
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <JsonLd data={[personJsonLd, websiteJsonLd]} />
