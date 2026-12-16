@@ -109,7 +109,7 @@ export const projects: Project[] = [
   },
   {
     slug: "delegends-commerce",
-    title: "DeLegends E-commerce",
+    title: "De Legends E-commerce",
     description: "Custom storefront, Stripe checkout, and order management.",
     overview:
       "A custom e-commerce platform connecting a Next.js storefront with Express/TypeScript APIs, PostgreSQL, and an admin dashboard for store operations.",
@@ -139,7 +139,7 @@ export const projects: Project[] = [
   },
   {
     slug: "delegends-barbershop",
-    title: "DeLegends Barbershop",
+    title: "De Legends Barbershop",
     description:
       "Salon booking, multi-location calendars, and staff operations.",
     overview:

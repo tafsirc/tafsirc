@@ -45,7 +45,7 @@ Status         : Open to exciting opportunities & collaborations ✅
 |---|---|---|
 | [**Visual Source**](https://my.visualsource.nl/) ⚽ | Next.js, Node.js, PostgreSQL, Docker | Multi-tenant sports media platform for automated matchday graphics, Fabric.js canvas rendering, and scheduled social publishing |
 | [**KDF Corporation ERP**](https://kdfcorporation.qom.bd/) 💼 | React, Hono, TypeScript, Turso / SQLite | End-to-end business operations & accounting ERP with procurement, payroll, approvals, audit logs, and printable reporting |
-| [**DeLegends Barbershop**](https://app.delegendsbarbershop.lt/) 💈 | Next.js, React, Node.js, PostgreSQL | Customer booking & staff management platform featuring multi-location scheduling, RBAC, checkout, and loyalty systems |
+| [**De Legends Barbershop**](https://app.delegendsbarbershop.lt/) 💈 | Next.js, React, Node.js, PostgreSQL | Customer booking & staff management platform featuring multi-location scheduling, RBAC, checkout, and loyalty systems |
 | [**Career Dock**](https://careerdock.app/) 🎯 | Next.js, Tailwind CSS, Gemini AI | AI-assisted job tracker with automated resume tailoring and cover letter generation |
 
 ---
