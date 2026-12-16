@@ -35,8 +35,7 @@ export function Education() {
             <span className="date">2021 — 2024</span>
           </div>
           <p className="education">
-            Academic Credentials · Completed · CGPA 3.67 / 4.0 · Online,
-            Self-Directed
+            Academic Credentials · Completed · CGPA 3.67 / 4.0 · Pasadena, CA
           </p>
         </div>
 
