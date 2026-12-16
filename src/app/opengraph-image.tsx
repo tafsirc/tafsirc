@@ -49,7 +49,7 @@ export default function Image() {
               {siteConfig.shortTitle}
             </span>
             <span style={{ fontSize: "28px", color: "#93c5fd", marginTop: "8px" }}>
-              Full Stack AI Engineer
+              {siteConfig.role}
             </span>
           </div>
         </div>

@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { siteConfig } from "@/lib/site";
 
 export function Hero() {
   const today = new Date().toLocaleDateString("en-US", {
@@ -26,7 +27,7 @@ export function Hero() {
         </h1>
         <div className="emerald-rule mt-4 mb-3 max-w-xs mx-auto" />
         <p className="text-muted-foreground text-sm tracking-widest uppercase font-sans">
-          Full Stack AI Engineer &mdash; Dhaka, Bangladesh
+          {siteConfig.role}
         </p>
       </div>
 
@@ -41,7 +42,7 @@ export function Hero() {
         <div className="md:col-span-2 bg-background p-6 pr-8">
           <p className="section-tag mb-3">Lead Story</p>
           <h2 className="font-serif text-2xl font-bold leading-snug text-foreground mb-4">
-            Full-Stack Engineer Builds Web Products from Idea to Deployment
+            Software Engineer &amp; Solutions Architect Turning Ideas into Production Systems
           </h2>
           <p className="drop-cap text-muted-foreground leading-relaxed text-[0.95rem]">
             Building web applications since 2022, Tafsir Chowdhury works across
@@ -50,7 +51,7 @@ export function Hero() {
             business operations software.
           </p>
           <p className="text-muted-foreground leading-relaxed text-[0.95rem] mt-3">
-            Currently serving as Full Stack AI Engineer at{" "}
+            Currently serving as {siteConfig.role} at{" "}
             <span className="text-foreground font-semibold">Standard Insights</span>,
             Tafsir specialises in durable background functions, idempotent data
             pipelines, and AI agent toolchains — the quiet machinery behind products
@@ -69,7 +70,7 @@ export function Hero() {
               asChild
               className="rounded-none border-foreground/30 hover:border-foreground/60 hover:bg-foreground/5 font-semibold px-5"
             >
-              <a href="/resume.pdf" download="Tafsir_Chowdhury-Full_Stack_AI_Engineer.pdf">
+              <a href="/resume.pdf" download="Tafsir_Chowdhury-Software_Engineer_and_Solutions_Architect.pdf">
                 Download Resume
               </a>
             </Button>
@@ -81,12 +82,11 @@ export function Hero() {
           <p className="section-tag mb-4">Key Facts</p>
           <div className="space-y-4">
             {[
-              { label: "Current Role", value: "Full Stack AI Engineer" },
+              { label: "Current Role", value: siteConfig.role },
               { label: "Employer", value: "Standard Insights, NY" },
               { label: "Experience", value: "Since 2022" },
               { label: "Degree", value: "B.Sc Computer Science" },
               { label: "GPA", value: "3.67 / 4.0" },
-              { label: "Location", value: "Dhaka, Bangladesh" },
             ].map(({ label, value }) => (
               <div key={label} className="border-b border-border pb-3 last:border-0 last:pb-0">
                 <p className="dateline mb-0.5">{label}</p>

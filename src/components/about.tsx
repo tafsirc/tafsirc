@@ -12,7 +12,7 @@ export function About() {
           <h2 className="font-serif text-3xl font-bold text-foreground mb-1 leading-tight">
             On Building Systems That Run When You Sleep
           </h2>
-          <p className="dateline mb-6">By Tafsir Chowdhury &mdash; Dhaka, Bangladesh</p>
+          <p className="dateline mb-6">By Tafsir Chowdhury &mdash; Software Engineer &amp; Solutions Architect</p>
 
           <p className="drop-cap text-muted-foreground leading-relaxed text-[0.95rem] mb-4">
             I build complete web applications with TypeScript, React, Next.js, and

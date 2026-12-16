@@ -1,8 +1,10 @@
+import { siteConfig } from "@/lib/site";
+
 export function Experience() {
   const experiences = [
     {
       company: "Standard Insights",
-      position: "Full Stack AI Engineer",
+      position: siteConfig.role,
       duration: "Oct 2024 — Present",
       location: "Remote · New York, USA",
       current: true,

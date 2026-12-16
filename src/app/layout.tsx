@@ -49,7 +49,7 @@ const personJsonLd = {
   name: siteConfig.author.name,
   url: siteConfig.url,
   email: siteConfig.author.email,
-  jobTitle: "Full Stack AI Engineer",
+  jobTitle: siteConfig.role,
   sameAs: [
     siteConfig.social.github,
     siteConfig.social.linkedin,
@@ -57,6 +57,7 @@ const personJsonLd = {
     siteConfig.social.leetcode,
   ],
   knowsAbout: [
+    "Software Architecture",
     "TypeScript",
     "Node.js",
     "Next.js",

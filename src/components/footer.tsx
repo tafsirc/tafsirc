@@ -22,7 +22,7 @@ export function Footer() {
             Tafsir Chowdhury
           </p>
           <p className="text-muted-foreground text-[0.65rem] tracking-widest uppercase font-sans mt-1">
-            Full Stack AI Engineer &mdash; Dhaka, Bangladesh
+            {siteConfig.role}
           </p>
         </div>
 

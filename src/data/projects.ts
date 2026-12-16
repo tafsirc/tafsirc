@@ -45,7 +45,7 @@ export const projects: Project[] = [
     "live": "https://app.standard-insights.com/",
     "featured": true,
     "problem": "Support survey research and AI analysis without tying long-running processing to a single web request.",
-    "contribution": "Full Stack AI Engineer: frontend, backend APIs, AI workflows, background processing, and deployment.",
+    "contribution": "Software Engineer & Solutions Architect: frontend, backend APIs, AI workflows, background processing, and deployment.",
     "outcome": "Survey creation, report generation, and contextual research assistance share a workflow backed by durable processing."
   },
   {

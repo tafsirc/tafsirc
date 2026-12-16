@@ -92,7 +92,7 @@ export default function SocialsPage() {
             {siteConfig.author.name}
           </h1>
           <p className="mt-2 text-sm text-muted-foreground">
-            Full Stack AI Engineer
+            {siteConfig.role}
           </p>
         </div>
 

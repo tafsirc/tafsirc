@@ -1,21 +1,22 @@
 export const siteConfig = {
   name: "Tafsir Chowdhury",
-  title: "Tafsir Chowdhury | Full Stack AI Engineer",
+  role: "Software Engineer & Solutions Architect",
+  title: "Tafsir Chowdhury | Software Engineer & Solutions Architect",
   shortTitle: "Tafsir Chowdhury",
   description:
-    "Portfolio of Tafsir Chowdhury — Full Stack AI Engineer building web products since 2022 with TypeScript, React, Node.js, Next.js, and applied AI. Explore research, ERP, staffing, sports, and commerce projects.",
+    "Portfolio of Tafsir Chowdhury — Software Engineer & Solutions Architect building web products since 2022 with TypeScript, React, Node.js, Next.js, and applied AI. Explore research, ERP, staffing, sports, and commerce projects.",
   url:
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ??
     "https://tafsir.qom.bd",
   locale: "en_US",
   keywords: [
     "Tafsir Chowdhury",
-    "Full Stack AI Engineer",
+    "Software Engineer",
+    "Solutions Architect",
     "TypeScript",
     "Node.js",
     "Next.js",
     "AWS",
-    "software engineer",
     "portfolio",
     "multi-LLM pipelines",
     "distributed systems",

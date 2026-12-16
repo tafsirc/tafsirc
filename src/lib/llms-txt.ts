@@ -8,7 +8,7 @@ export function generateLlmsTxt(): string {
     "",
     `> ${siteConfig.description}`,
     "",
-    "Backend-first Full Stack AI Engineer at Standard Insights. This site is a personal portfolio with project case studies and contact information.",
+    "Software Engineer & Solutions Architect at Standard Insights. This site is a personal portfolio with project case studies and contact information.",
     "",
     `- Email: ${siteConfig.author.email}`,
     `- GitHub: ${siteConfig.social.github}`,

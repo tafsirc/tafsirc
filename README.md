@@ -1,8 +1,8 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tafsir%20Chowdhury&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full-Stack%20AI%20Engineer%20%C2%B7%20TypeScript%20%7C%20Node.js%20%7C%20Next.js&descAlignY=55&descSize=14)
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Tafsir%20Chowdhury&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Engineer%20%26%20Solutions%20Architect%20%C2%B7%20TypeScript%20%7C%20Node.js%20%7C%20Next.js&descAlignY=55&descSize=14)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+I%27m+Tafsir+%F0%9F%91%8B;Full-Stack+AI+Engineer;Building+scalable+web+apps+%26+applied+AI+systems;Architecting+distributed+workers+%26+multi-LLM+pipelines;Open+to+collaborations+%26+exciting+opportunities+%E2%9C%85)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hey+there%2C+I%27m+Tafsir+%F0%9F%91%8B;Software+Engineer+%26+Solutions+Architect;Building+scalable+web+apps+%26+applied+AI+systems;Architecting+distributed+workers+%26+multi-LLM+pipelines;Open+to+collaborations+%26+exciting+opportunities+%E2%9C%85)](https://git.io/typing-svg)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=tafsirc&style=flat-square&color=A78BFA&label=Profile+Views)
 &nbsp;
@@ -16,13 +16,13 @@
 
 ```yaml
 Name           : Tafsir Chowdhury
-Location       : Dhaka, Bangladesh 🇧🇩
+Title          : Software Engineer & Solutions Architect
 Education      : B.S. in Computer Science (CGPA 3.67)
 Institution    : University of the People | California, USA
-Current Role   : Full-Stack AI Engineer @ Standard Insights
+Company        : Standard Insights
 Experience     : 3+ Years Building Production Systems
 Core Stack     : TypeScript · Next.js · Node.js · PostgreSQL · AWS
-Specialties    : [Full-Stack Development, Applied AI / LLM Pipelines, Distributed Systems]
+Specialties    : [Software Architecture, Full-Stack Development, Applied AI / LLM Pipelines, Distributed Systems]
 Certifications : [Meta Front-End & Back-End, IBM Full Stack, AWS Fundamentals]
 Status         : Open to exciting opportunities & collaborations ✅
 ```

@@ -7,7 +7,6 @@ export function Contact() {
   const contactInfo = [
     { label: "Email", value: "tafsircy@gmail.com", href: "mailto:tafsircy@gmail.com" },
     { label: "Phone", value: "+880 1983 510532", href: "tel:+8801983510532" },
-    { label: "Location", value: "Dhaka, Bangladesh", href: null },
   ];
 
   const socials = [

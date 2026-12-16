@@ -17,7 +17,7 @@ import { siteConfig } from "@/lib/site";
 export const metadata = createMetadata({
   title: "All Projects",
   description:
-    "Browse projects by Tafsir Chowdhury — Full Stack AI Engineer. Production SaaS, AI platforms, and full-stack applications.",
+    "Browse projects by Tafsir Chowdhury — Software Engineer & Solutions Architect. Production SaaS, AI platforms, and full-stack applications.",
   path: "/projects",
   keywords: ["projects", "portfolio", "SaaS", "AI platforms"],
 });
