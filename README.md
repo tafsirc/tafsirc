@@ -36,9 +36,6 @@ Status         : Open to exciting opportunities & collaborations ✅
 <a href="https://github.com/tafsirc/warden-worker">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=tafsirc&repo=warden-worker&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA" />
 </a>
-<a href="https://github.com/tafsirc/nextjs-blog-cms">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=tafsirc&repo=nextjs-blog-cms&theme=tokyonight&hide_border=true&title_color=A78BFA&icon_color=A78BFA" />
-</a>
 
 </div>
 

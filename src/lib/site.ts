@@ -30,6 +30,5 @@ export const siteConfig = {
     linkedin: "https://linkedin.com/in/tafsirc",
     upwork: "https://www.upwork.com/freelancers/~01a150d13d45613490",
     leetcode: "https://leetcode.com/u/tafsirc",
-    medium: "https://medium.com/@tafsirc",
   },
 } as const;

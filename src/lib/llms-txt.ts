@@ -1,24 +1,20 @@
 import { projects } from "@/data/projects";
-import { fetchMediumArticles } from "@/lib/medium";
 import { absoluteUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
-export async function generateLlmsTxt(): Promise<string> {
-  const articles = await fetchMediumArticles();
-
+export function generateLlmsTxt(): string {
   const lines: string[] = [
     `# ${siteConfig.shortTitle}`,
     "",
     `> ${siteConfig.description}`,
     "",
-    "Backend-first Full Stack AI Engineer at Standard Insights. This site is a personal portfolio with project case studies, technical articles, and contact information.",
+    "Backend-first Full Stack AI Engineer at Standard Insights. This site is a personal portfolio with project case studies and contact information.",
     "",
     `- Email: ${siteConfig.author.email}`,
     `- GitHub: ${siteConfig.social.github}`,
     `- LinkedIn: ${siteConfig.social.linkedin}`,
     `- Upwork: ${siteConfig.social.upwork}`,
     `- LeetCode: ${siteConfig.social.leetcode}`,
-    `- Medium: ${siteConfig.social.medium}`,
     "",
     "## Main Pages",
     "",
@@ -26,25 +22,12 @@ export async function generateLlmsTxt(): Promise<string> {
     `- [Projects](${absoluteUrl("/projects")}): Full list of production and side projects.`,
   ];
 
-  if (articles.length > 0) {
-    lines.push(
-      `- [Articles](${absoluteUrl("/blog")}): Technical writing on full stack development and AI.`,
-    );
-  }
-
   lines.push("", "## Projects", "");
 
   for (const project of projects) {
     lines.push(
       `- [${project.title}](${absoluteUrl(`/projects/${project.slug}`)}): ${project.description}`,
     );
-  }
-
-  if (articles.length > 0) {
-    lines.push("", "## Articles", "");
-    for (const article of articles) {
-      lines.push(`- [${article.title}](${article.link}): ${article.excerpt}`);
-    }
   }
 
   lines.push(

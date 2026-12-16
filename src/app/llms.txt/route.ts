@@ -2,8 +2,8 @@ import { generateLlmsTxt } from "@/lib/llms-txt";
 
 export const revalidate = 3600;
 
-export async function GET() {
-  const body = await generateLlmsTxt();
+export function GET() {
+  const body = generateLlmsTxt();
 
   return new Response(body, {
     headers: {

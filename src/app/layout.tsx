@@ -8,7 +8,6 @@ import { Footer } from "@/components/footer";
 import { ThemeProvider } from "@/components/theme-provider";
 import ScrollTracker from "@/components/scroll-tracker";
 import { Analytics } from "@vercel/analytics/next";
-import { fetchMediumArticles } from "@/lib/medium";
 import { JsonLd } from "@/components/json-ld";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -56,7 +55,6 @@ const personJsonLd = {
     siteConfig.social.linkedin,
     siteConfig.social.upwork,
     siteConfig.social.leetcode,
-    siteConfig.social.medium,
   ],
   knowsAbout: [
     "TypeScript",
@@ -88,13 +86,11 @@ const websiteJsonLd = {
   },
 };
 
-export default async function RootLayout({
+export default function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const articles = await fetchMediumArticles();
-
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={`${inter.variable} ${playfair.variable} ${inter.className}`}>
@@ -102,7 +98,7 @@ export default async function RootLayout({
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <ScrollTracker />
           <div className="flex flex-col min-h-screen">
-            <Navbar showBlog={articles.length > 0} />
+            <Navbar />
             <main className="flex-grow">{children}</main>
             <Footer />
           </div>

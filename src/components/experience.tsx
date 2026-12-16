@@ -88,7 +88,7 @@ export function Experience() {
               </div>
             </div>
 
-            {/* Right — article body */}
+            {/* Right — role details */}
             <div className="md:col-span-2 column-rule pl-8">
               {/* Deck / lede */}
               <p className="font-serif text-lg italic text-foreground/80 leading-relaxed mb-5 border-b border-border pb-5">

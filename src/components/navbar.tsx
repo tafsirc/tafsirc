@@ -12,7 +12,7 @@ import {
   SheetClose,
 } from "@/components/ui/sheet";
 
-const baseNavLinks = [
+const navLinks = [
   { href: "/#about", label: "About" },
   { href: "/#experience", label: "Experience" },
   { href: "/projects", label: "Projects" },
@@ -22,17 +22,7 @@ const baseNavLinks = [
   { href: "/#contact", label: "Contact" },
 ];
 
-const blogNavLink = { href: "/blog", label: "Articles" };
-
-interface NavbarProps {
-  showBlog?: boolean;
-}
-
-export function Navbar({ showBlog = false }: NavbarProps) {
-  const navLinks = showBlog
-    ? [...baseNavLinks.slice(0, 5), blogNavLink, ...baseNavLinks.slice(5)]
-    : baseNavLinks;
-
+export function Navbar() {
   const pathname = usePathname();
   if (pathname === "/socials") return null;
 

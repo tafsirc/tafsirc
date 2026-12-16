@@ -15,7 +15,6 @@ export function Contact() {
     { label: "LinkedIn", href: siteConfig.social.linkedin },
     { label: "Upwork", href: siteConfig.social.upwork },
     { label: "LeetCode", href: "https://leetcode.com/u/tafsirc" },
-    { label: "Medium", href: "https://medium.com/@tafsirc" },
   ];
 
   return (

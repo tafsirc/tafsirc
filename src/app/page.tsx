@@ -1,7 +1,5 @@
 import { About } from "@/components/about";
-import { Blog } from "@/components/blog";
 import { Contact } from "@/components/contact";
-import { fetchMediumArticles } from "@/lib/medium";
 import { Education } from "@/components/education";
 import { Experience } from "@/components/experience";
 import { Hero } from "@/components/hero";
@@ -18,9 +16,7 @@ export const metadata = createMetadata({
   path: "/",
 });
 
-export default async function Home() {
-  const articles = await fetchMediumArticles();
-
+export default function Home() {
   return (
     <div className="container mx-auto px-4">
       <Hero />
@@ -30,7 +26,6 @@ export default async function Home() {
       <ProfessionalProof />
       <LeetCode />
       <Skills />
-      <Blog articles={articles} />
       <Education />
       <Contact />
     </div>

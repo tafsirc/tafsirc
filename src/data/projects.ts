@@ -327,30 +327,6 @@ export const projects: Project[] = [
     live: "https://exam.legalfist.com",
     featured: false,
   },
-  {
-    slug: "mind-the-blog",
-    title: "Mind The Blog",
-    description:
-      "A smart reminder for the latest article of all of your favorite blog sites.",
-    overview:
-      "Mind The Blog is a productivity tool that keeps users updated with the latest articles from their favorite blog sites. Users can subscribe to blogs and receive automated email notifications via Mailgun whenever new content is published. The application features secure authentication through Next Auth and a responsive design optimized for both mobile and desktop.",
-    technologies: [
-      "Next.js",
-      "React",
-      "TypeScript",
-      "ShadCN",
-      "Prisma",
-      "Next Auth",
-      "MongoDB",
-    ],
-    features: [
-      "Implemented Mailgun to send automated emails to users whenever their favorite blog publishes a new article.",
-      "Responsive design optimized for both mobile and desktop devices.",
-    ],
-    github: "https://github.com/tafsirc/mind-the-blog",
-    live: "https://mindtheblog.vercel.app",
-    featured: false,
-  },
 ];
 
 export const featuredProjects = projects.filter((project) => project.featured);
