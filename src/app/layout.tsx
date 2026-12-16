@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
-import { Navbar } from "@/components/navbar";
-import { Footer } from "@/components/footer";
-import { ThemeProvider } from "next-themes";
-import ScrollTracker from "@/components/scroll-tracker";
 import { Analytics } from "@vercel/analytics/next";
+import { ThemeProvider } from "next-themes";
+import { Footer } from "@/components/footer";
 import { JsonLd } from "@/components/json-ld";
+import { Navbar } from "@/components/navbar";
+import ScrollTracker from "@/components/scroll-tracker";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -93,13 +93,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${inter.variable} ${playfair.variable} ${inter.className}`}>
+      <body
+        className={`${inter.variable} ${playfair.variable} ${inter.className}`}
+      >
         <JsonLd data={[personJsonLd, websiteJsonLd]} />
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <ScrollTracker />
           <div className="flex flex-col min-h-screen">
             <Navbar />
-            <main className="flex-grow">{children}</main>
+            <main className="grow">{children}</main>
             <Footer />
           </div>
         </ThemeProvider>

@@ -1,7 +1,7 @@
-import { siteConfig } from "@/lib/site";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { siteConfig } from "@/lib/site";
 
 export function Contact() {
   const email = siteConfig.author.email;
@@ -35,7 +35,10 @@ export function Contact() {
 
           <div className="space-y-4 mb-8">
             {contactInfo.map(({ label, value, href }) => (
-              <div key={label} className="border-b border-border pb-3 last:border-0 last:pb-0">
+              <div
+                key={label}
+                className="border-b border-border pb-3 last:border-0 last:pb-0"
+              >
                 <p className="dateline mb-0.5">{label}</p>
                 <a
                   href={href}
@@ -70,8 +73,11 @@ export function Contact() {
 
           <form className="space-y-4" action={`mailto:${email}`} method="GET">
             <div>
-              <label className="dateline block mb-1.5">Your Name</label>
+              <label htmlFor="contact-name" className="dateline block mb-1.5">
+                Your Name
+              </label>
               <Input
+                id="contact-name"
                 placeholder="Full name"
                 name="name"
                 required
@@ -79,8 +85,14 @@ export function Contact() {
               />
             </div>
             <div>
-              <label className="dateline block mb-1.5">Subject</label>
+              <label
+                htmlFor="contact-subject"
+                className="dateline block mb-1.5"
+              >
+                Subject
+              </label>
               <Input
+                id="contact-subject"
                 placeholder="What is this about?"
                 name="subject"
                 required
@@ -88,8 +100,14 @@ export function Contact() {
               />
             </div>
             <div>
-              <label className="dateline block mb-1.5">Message</label>
+              <label
+                htmlFor="contact-message"
+                className="dateline block mb-1.5"
+              >
+                Message
+              </label>
               <Textarea
+                id="contact-message"
                 placeholder="Your message..."
                 name="body"
                 required

@@ -34,7 +34,11 @@ export default function LeetCode() {
   const isInView = useInView(sectionRef, { once: true, amount: 0.2 });
 
   return (
-    <section id="problem-solving" className="py-16 max-w-5xl mx-auto px-4" ref={sectionRef}>
+    <section
+      id="problem-solving"
+      className="py-16 max-w-5xl mx-auto px-4"
+      ref={sectionRef}
+    >
       <div className="section-rule">
         <span className="section-tag shrink-0">Problem Solving</span>
       </div>
@@ -60,7 +64,10 @@ export default function LeetCode() {
             transition={{ duration: 0.4, delay: index * 0.1 }}
           >
             {/* Emerald accent top rule */}
-            <div className="h-[3px] w-8 mb-4" style={{ backgroundColor: "#34d399" }} />
+            <div
+              className="h-[3px] w-8 mb-4"
+              style={{ backgroundColor: "#34d399" }}
+            />
 
             <motion.p
               className="font-serif text-5xl font-black text-foreground leading-none mb-2"

@@ -25,7 +25,9 @@ export function Education() {
             ].map(({ label, value }) => (
               <div key={label}>
                 <p className="dateline mb-0.5">{label}</p>
-                <p className="text-foreground text-sm font-semibold font-sans">{value}</p>
+                <p className="text-foreground text-sm font-semibold font-sans">
+                  {value}
+                </p>
               </div>
             ))}
           </div>
@@ -57,10 +59,25 @@ export function Education() {
                 href: "https://www.coursera.org/account/accomplishments/specialization/790A6Q46ZUY6",
               },
             ].map((cert) => (
-              <div key={cert.name} className="border-b border-border pb-4 last:border-0 last:pb-0">
+              <div
+                key={cert.name}
+                className="border-b border-border pb-4 last:border-0 last:pb-0"
+              >
                 <div className="flex items-start gap-2 mb-1">
-                  <span className="font-serif font-bold text-sm shrink-0 mt-0.5" style={{ color: "#34d399" }}>✓</span>
-                  <a href={cert.href} target="_blank" rel="noopener noreferrer" className="text-foreground text-sm font-semibold font-sans leading-snug hover:underline">{cert.name} ↗</a>
+                  <span
+                    className="font-serif font-bold text-sm shrink-0 mt-0.5"
+                    style={{ color: "#34d399" }}
+                  >
+                    ✓
+                  </span>
+                  <a
+                    href={cert.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-foreground text-sm font-semibold font-sans leading-snug hover:underline"
+                  >
+                    {cert.name} ↗
+                  </a>
                 </div>
                 <p className="dateline pl-5">{cert.issuer}</p>
               </div>

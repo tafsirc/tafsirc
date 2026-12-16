@@ -12,35 +12,40 @@ export function About() {
           <h2 className="font-serif text-3xl font-bold text-foreground mb-1 leading-tight">
             On Building Systems That Run When You Sleep
           </h2>
-          <p className="dateline mb-6">By Tafsir Chowdhury &mdash; Software Engineer &amp; Solutions Architect</p>
+          <p className="dateline mb-6">
+            By Tafsir Chowdhury &mdash; Software Engineer &amp; Solutions
+            Architect
+          </p>
 
           <p className="drop-cap text-muted-foreground leading-relaxed text-[0.95rem] mb-4">
-            I build complete web applications with TypeScript, React, Next.js, and
-            Node.js, from responsive interfaces to APIs, databases, and deployment.
-            Since 2022, I have worked on examination tools, AI research workflows,
-            and custom platforms that connect a customer experience with business
-            operations.
+            I build complete web applications with TypeScript, React, Next.js,
+            and Node.js, from responsive interfaces to APIs, databases, and
+            deployment. Since 2022, I have worked on examination tools, AI
+            research workflows, and custom platforms that connect a customer
+            experience with business operations.
           </p>
           <p className="text-muted-foreground leading-relaxed text-[0.95rem] mb-4">
             At Standard Insights, I architect multi-phase AI pipelines using
-            durable Inngest functions, own distributed worker microservices across
-            multiple queue types, and build REST APIs that handle real production
-            load. Before that, at HJ Animation Shop, I built Aximus — an autonomous
-            AI customer support platform powered by RAG and tool-calling agents.
+            durable Inngest functions, own distributed worker microservices
+            across multiple queue types, and build REST APIs that handle real
+            production load. Before that, at HJ Animation Shop, I built Aximus —
+            an autonomous AI customer support platform powered by RAG and
+            tool-calling agents.
           </p>
           <p className="text-muted-foreground leading-relaxed text-[0.95rem]">
             Earlier, at Legal Fist, I built and deployed an online examination
             platform with timed tests, automatic scoring, and student and admin
             dashboards. I also contribute fixes and documentation to open-source
-            projects. I hold a Bachelor of Science in Computer Science from the University
-            of the People (CGPA 3.67), and carry software engineering
+            projects. I hold a Bachelor of Science in Computer Science from the
+            University of the People (CGPA 3.67), and carry software engineering
             certifications from IBM, Meta, and AWS.
           </p>
 
           {/* Pull quote */}
           <div className="pull-quote mt-8">
-            &ldquo;I architect systems that run when you sleep — multi-LLM pipelines,
-            distributed workers, and APIs that scale without drama.&rdquo;
+            &ldquo;I architect systems that run when you sleep — multi-LLM
+            pipelines, distributed workers, and APIs that scale without
+            drama.&rdquo;
           </div>
         </div>
 
@@ -75,8 +80,13 @@ export function About() {
             <div className="border-t border-border pt-4">
               <p className="dateline mb-1">Availability</p>
               <div className="flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full animate-pulse" style={{ backgroundColor: "#34d399" }} />
-                <p className="text-foreground text-sm font-sans">Open to work</p>
+                <span
+                  className="w-2 h-2 rounded-full animate-pulse"
+                  style={{ backgroundColor: "#34d399" }}
+                />
+                <p className="text-foreground text-sm font-sans">
+                  Open to work
+                </p>
               </div>
             </div>
           </div>

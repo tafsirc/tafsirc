@@ -16,7 +16,15 @@ export function Experience() {
         "Built REST APIs in Express.js with MongoDB and Redis; implemented JWT auth, RBAC, and Google OAuth2 for Google Sheets and Slack integrations.",
         "Containerized production services with Docker, GitHub Actions CI/CD, and deployments on AWS ECS and Railway.",
       ],
-      tags: ["Inngest", "Gemini", "Node.js", "Redis", "AWS ECS", "Docker", "MongoDB"],
+      tags: [
+        "Inngest",
+        "Gemini",
+        "Node.js",
+        "Redis",
+        "AWS ECS",
+        "Docker",
+        "MongoDB",
+      ],
     },
     {
       company: "HJ Animation Shop LTD",
@@ -55,15 +63,23 @@ export function Experience() {
       </div>
 
       <div className="space-y-0 divide-y divide-border">
-        {experiences.map((exp, index) => (
-          <div key={index} className="py-10 grid md:grid-cols-3 gap-8">
+        {experiences.map((exp) => (
+          <div
+            key={`${exp.company}-${exp.position}`}
+            className="py-10 grid md:grid-cols-3 gap-8"
+          >
             {/* Left — dateline metadata */}
             <div className="md:col-span-1">
               <div className="flex items-center gap-2 mb-2">
                 {exp.current && (
-                  <span className="flex items-center gap-1.5 text-[0.65rem] tracking-widest uppercase font-bold font-sans"
-                    style={{ color: "#34d399" }}>
-                    <span className="w-1.5 h-1.5 rounded-full animate-pulse" style={{ backgroundColor: "#34d399" }} />
+                  <span
+                    className="flex items-center gap-1.5 text-[0.65rem] tracking-widest uppercase font-bold font-sans"
+                    style={{ color: "#34d399" }}
+                  >
+                    <span
+                      className="w-1.5 h-1.5 rounded-full animate-pulse"
+                      style={{ backgroundColor: "#34d399" }}
+                    />
                     Current
                   </span>
                 )}
@@ -71,7 +87,10 @@ export function Experience() {
               <h3 className="font-serif text-2xl font-bold text-foreground leading-tight mb-1">
                 {exp.company}
               </h3>
-              <p className="text-sm font-semibold font-sans mb-3" style={{ color: "#34d399" }}>
+              <p
+                className="text-sm font-semibold font-sans mb-3"
+                style={{ color: "#34d399" }}
+              >
                 {exp.position}
               </p>
               <p className="dateline mb-1">{exp.duration}</p>
@@ -100,8 +119,14 @@ export function Experience() {
               {/* Responsibilities */}
               <ul className="space-y-3">
                 {exp.responsibilities.map((resp, idx) => (
-                  <li key={idx} className="flex gap-3 text-[0.9rem] text-muted-foreground leading-relaxed font-sans">
-                    <span className="font-serif font-bold mt-0.5 shrink-0" style={{ color: "#34d399" }}>
+                  <li
+                    key={resp}
+                    className="flex gap-3 text-[0.9rem] text-muted-foreground leading-relaxed font-sans"
+                  >
+                    <span
+                      className="font-serif font-bold mt-0.5 shrink-0"
+                      style={{ color: "#34d399" }}
+                    >
                       {String(idx + 1).padStart(2, "0")}.
                     </span>
                     {resp}

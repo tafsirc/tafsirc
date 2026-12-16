@@ -1,15 +1,15 @@
 "use client";
 
+import { Menu } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ModeToggle } from "@/components/mode-toggle";
-import { Menu } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Sheet,
+  SheetClose,
   SheetContent,
   SheetTrigger,
-  SheetClose,
 } from "@/components/ui/sheet";
 
 const navLinks = [
@@ -57,7 +57,11 @@ export function Navbar() {
           <ModeToggle />
           <Sheet>
             <SheetTrigger asChild>
-              <Button variant="ghost" size="icon" className="md:hidden hover:bg-foreground/5 rounded-none">
+              <Button
+                variant="ghost"
+                size="icon"
+                className="md:hidden hover:bg-foreground/5 rounded-none"
+              >
                 <Menu className="h-5 w-5" />
                 <span className="sr-only">Toggle menu</span>
               </Button>
@@ -65,7 +69,9 @@ export function Navbar() {
             <SheetContent className="w-[280px] border-border bg-background rounded-none">
               <div className="flex flex-col gap-4 mt-8">
                 <div className="mb-4">
-                  <p className="font-serif text-xl font-bold text-foreground">Tafsir C.</p>
+                  <p className="font-serif text-xl font-bold text-foreground">
+                    Tafsir C.
+                  </p>
                   <div className="h-px bg-border mt-2" />
                 </div>
                 <nav className="flex flex-col">

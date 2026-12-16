@@ -1,6 +1,7 @@
+import { ArrowRight, ExternalLink } from "lucide-react";
 import Link from "next/link";
+import { GithubIcon } from "@/components/brand-icons";
 import { featuredProjects } from "@/data/projects";
-import { ExternalLink, Github, ArrowRight } from "lucide-react";
 
 export function Projects() {
   return (
@@ -11,13 +12,14 @@ export function Projects() {
 
       <div className="grid md:grid-cols-2 gap-px bg-border">
         {featuredProjects.map((project) => (
-          <div key={project.slug} className="bg-background p-8 border-b border-border">
+          <div
+            key={project.slug}
+            className="bg-background p-8 border-b border-border"
+          >
             {/* Project Header */}
             <div className="mb-4">
               <h3 className="font-serif text-2xl font-bold text-foreground leading-tight mb-2 hover:text-emerald-400 transition-colors">
-                <Link href={`/projects/${project.slug}`}>
-                  {project.title}
-                </Link>
+                <Link href={`/projects/${project.slug}`}>{project.title}</Link>
               </h3>
               <p className="font-serif text-lg italic text-muted-foreground leading-relaxed">
                 {project.description}
@@ -28,9 +30,9 @@ export function Projects() {
 
             {/* Tech Stack Tags */}
             <div className="flex flex-wrap gap-2 mb-6">
-              {project.technologies.slice(0, 5).map((tech, idx) => (
+              {project.technologies.slice(0, 5).map((tech) => (
                 <span
-                  key={idx}
+                  key={tech}
                   className="text-[0.65rem] tracking-widest uppercase border border-border px-2 py-0.5 text-foreground font-sans"
                 >
                   {tech}
@@ -45,9 +47,15 @@ export function Projects() {
 
             {/* Key Features */}
             <ul className="space-y-2.5 mb-8">
-              {project.features.slice(0, 3).map((feature, idx) => (
-                <li key={idx} className="flex gap-2.5 text-[0.85rem] text-muted-foreground leading-relaxed font-sans">
-                  <span className="font-serif font-bold mt-0.5 shrink-0" style={{ color: "#34d399" }}>
+              {project.features.slice(0, 3).map((feature) => (
+                <li
+                  key={feature}
+                  className="flex gap-2.5 text-[0.85rem] text-muted-foreground leading-relaxed font-sans"
+                >
+                  <span
+                    className="font-serif font-bold mt-0.5 shrink-0"
+                    style={{ color: "#34d399" }}
+                  >
                     &mdash;
                   </span>
                   {feature}
@@ -64,7 +72,7 @@ export function Projects() {
                   rel="noopener noreferrer"
                   className="flex items-center gap-1.5 text-xs tracking-widest uppercase font-sans font-semibold text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  <Github className="w-3.5 h-3.5" /> Source
+                  <GithubIcon className="w-3.5 h-3.5" /> Source
                 </a>
               )}
               {project.live && (

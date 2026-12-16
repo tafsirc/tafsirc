@@ -1,16 +1,11 @@
-import { projects } from "@/data/projects";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import type { Metadata } from "next";
 import { JsonLd } from "@/components/json-ld";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { projects } from "@/data/projects";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
@@ -113,11 +108,26 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
 
       {project.contribution && (
         <Card className="mb-8">
-          <CardHeader><CardTitle>My Contribution</CardTitle></CardHeader>
+          <CardHeader>
+            <CardTitle>My Contribution</CardTitle>
+          </CardHeader>
           <CardContent className="space-y-4 text-muted-foreground leading-relaxed">
-            {project.problem && <p><strong className="text-foreground">The problem: </strong>{project.problem}</p>}
-            <p><strong className="text-foreground">My role: </strong>{project.contribution}</p>
-            {project.outcome && <p><strong className="text-foreground">The result: </strong>{project.outcome}</p>}
+            {project.problem && (
+              <p>
+                <strong className="text-foreground">The problem: </strong>
+                {project.problem}
+              </p>
+            )}
+            <p>
+              <strong className="text-foreground">My role: </strong>
+              {project.contribution}
+            </p>
+            {project.outcome && (
+              <p>
+                <strong className="text-foreground">The result: </strong>
+                {project.outcome}
+              </p>
+            )}
           </CardContent>
         </Card>
       )}
@@ -129,8 +139,8 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
         </CardHeader>
         <CardContent>
           <ul className="space-y-3">
-            {project.features.map((feature, idx) => (
-              <li key={idx} className="flex gap-3">
+            {project.features.map((feature) => (
+              <li key={feature} className="flex gap-3">
                 <span className="text-primary font-bold mt-0.5">&#10003;</span>
                 <span className="text-muted-foreground text-justify">
                   {feature}
@@ -148,8 +158,12 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
         </CardHeader>
         <CardContent>
           <div className="flex flex-wrap gap-2">
-            {project.technologies.map((tech, idx) => (
-              <Badge key={idx} variant="secondary" className="text-sm px-3 py-1">
+            {project.technologies.map((tech) => (
+              <Badge
+                key={tech}
+                variant="secondary"
+                className="text-sm px-3 py-1"
+              >
                 {tech}
               </Badge>
             ))}
@@ -161,22 +175,14 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
       <div className="flex gap-4 flex-wrap">
         {project.github && (
           <Button asChild variant="outline">
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={project.github} target="_blank" rel="noopener noreferrer">
               View on GitHub
             </a>
           </Button>
         )}
         {project.live && (
           <Button asChild>
-            <a
-              href={project.live}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={project.live} target="_blank" rel="noopener noreferrer">
               Live Demo
             </a>
           </Button>

@@ -42,20 +42,23 @@ export function Hero() {
         <div className="md:col-span-2 bg-background p-6 pr-8">
           <p className="section-tag mb-3">Lead Story</p>
           <h2 className="font-serif text-2xl font-bold leading-snug text-foreground mb-4">
-            Software Engineer &amp; Solutions Architect Turning Ideas into Production Systems
+            Software Engineer &amp; Solutions Architect Turning Ideas into
+            Production Systems
           </h2>
           <p className="drop-cap text-muted-foreground leading-relaxed text-[0.95rem]">
             Building web applications since 2022, Tafsir Chowdhury works across
-            frontend interfaces, backend APIs, databases, and deployment. His work
-            spans AI research tools, sports platforms, staffing, e-commerce, and
-            business operations software.
+            frontend interfaces, backend APIs, databases, and deployment. His
+            work spans AI research tools, sports platforms, staffing,
+            e-commerce, and business operations software.
           </p>
           <p className="text-muted-foreground leading-relaxed text-[0.95rem] mt-3">
             Currently serving as {siteConfig.role} at{" "}
-            <span className="text-foreground font-semibold">Standard Insights</span>,
-            Tafsir specialises in durable background functions, idempotent data
-            pipelines, and AI agent toolchains — the quiet machinery behind products
-            that scale.
+            <span className="text-foreground font-semibold">
+              Standard Insights
+            </span>
+            , Tafsir specialises in durable background functions, idempotent
+            data pipelines, and AI agent toolchains — the quiet machinery behind
+            products that scale.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
             <Button
@@ -63,14 +66,19 @@ export function Hero() {
               className="text-background font-semibold rounded-none transition-colors px-5"
               style={{ backgroundColor: "#34d399", color: "#0a0a08" }}
             >
-              <a target="_blank" href="/resume.pdf">View Resume</a>
+              <a target="_blank" rel="noopener noreferrer" href="/resume.pdf">
+                View Resume
+              </a>
             </Button>
             <Button
               variant="outline"
               asChild
               className="rounded-none border-foreground/30 hover:border-foreground/60 hover:bg-foreground/5 font-semibold px-5"
             >
-              <a href="/resume.pdf" download="Tafsir_Chowdhury-Software_Engineer_and_Solutions_Architect.pdf">
+              <a
+                href="/resume.pdf"
+                download="Tafsir_Chowdhury-Software_Engineer_and_Solutions_Architect.pdf"
+              >
                 Download Resume
               </a>
             </Button>
@@ -88,9 +96,14 @@ export function Hero() {
               { label: "Degree", value: "B.Sc Computer Science" },
               { label: "GPA", value: "3.67 / 4.0" },
             ].map(({ label, value }) => (
-              <div key={label} className="border-b border-border pb-3 last:border-0 last:pb-0">
+              <div
+                key={label}
+                className="border-b border-border pb-3 last:border-0 last:pb-0"
+              >
                 <p className="dateline mb-0.5">{label}</p>
-                <p className="text-foreground text-sm font-semibold font-sans">{value}</p>
+                <p className="text-foreground text-sm font-semibold font-sans">
+                  {value}
+                </p>
               </div>
             ))}
           </div>
@@ -98,8 +111,13 @@ export function Hero() {
           <div className="mt-6 pt-4 border-t border-border">
             <p className="section-tag mb-3">Status</p>
             <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" style={{ backgroundColor: "#34d399" }} />
-              <span className="text-sm text-muted-foreground font-sans">Open to opportunities</span>
+              <span
+                className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
+                style={{ backgroundColor: "#34d399" }}
+              />
+              <span className="text-sm text-muted-foreground font-sans">
+                Open to opportunities
+              </span>
             </div>
           </div>
         </div>

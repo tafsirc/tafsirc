@@ -1,3 +1,7 @@
+import Link from "next/link";
+import { JsonLd } from "@/components/json-ld";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -6,12 +10,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
 import { projects } from "@/data/projects";
-import Link from "next/link";
-import { createMetadata, absoluteUrl } from "@/lib/seo";
-import { JsonLd } from "@/components/json-ld";
+import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 export const metadata = createMetadata({
@@ -68,17 +68,20 @@ export default function AllProjectsPage() {
               <CardTitle>{project.title}</CardTitle>
               <CardDescription>{project.description}</CardDescription>
             </CardHeader>
-            <CardContent className="flex-grow">
+            <CardContent className="grow">
               <div className="mb-4 flex flex-wrap gap-2">
-                {project.technologies.map((tech, idx) => (
-                  <Badge key={idx} variant="secondary">
+                {project.technologies.map((tech) => (
+                  <Badge key={tech} variant="secondary">
                     {tech}
                   </Badge>
                 ))}
               </div>
               <ul className="list-disc pl-5 space-y-2">
-                {project.features.map((feature, idx) => (
-                  <li key={idx} className="text-justify text-sm text-muted-foreground">
+                {project.features.map((feature) => (
+                  <li
+                    key={feature}
+                    className="text-justify text-sm text-muted-foreground"
+                  >
                     {feature}
                   </li>
                 ))}
@@ -87,7 +90,11 @@ export default function AllProjectsPage() {
             <CardFooter className="flex justify-between gap-2">
               {project.github ? (
                 <Button asChild variant="outline" size="sm">
-                  <a href={project.github} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={project.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     GitHub
                   </a>
                 </Button>
@@ -101,7 +108,11 @@ export default function AllProjectsPage() {
               </Button>
               {project.live ? (
                 <Button asChild size="sm">
-                  <a href={project.live} target="_blank" rel="noopener noreferrer">
+                  <a
+                    href={project.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
                     Live Demo
                   </a>
                 </Button>

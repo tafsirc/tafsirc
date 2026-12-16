@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+
 const ClientReOrder = dynamic(() => import("./reorder"), { ssr: false });
 
 export function Skills() {
@@ -78,9 +79,9 @@ export function Skills() {
           </p>
         </div>
 
-        {skillCategories.map((cat, i) => (
+        {skillCategories.map((cat) => (
           <div
-            key={i}
+            key={cat.category}
             className="bg-background pt-5 pb-6 px-6"
             style={{ borderTop: "1px solid hsl(var(--border))" }}
           >
@@ -88,7 +89,10 @@ export function Skills() {
             <p className="font-serif text-base font-bold italic text-foreground mb-1 leading-tight">
               {cat.category}
             </p>
-            <div className="h-px mb-4" style={{ backgroundColor: "#34d399", opacity: 0.5 }} />
+            <div
+              className="h-px mb-4"
+              style={{ backgroundColor: "#34d399", opacity: 0.5 }}
+            />
             <ClientReOrder
               className="cursor-grab active:cursor-grabbing h-7"
               parentClassName="flex flex-wrap gap-2"

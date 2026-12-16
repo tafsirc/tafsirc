@@ -1,8 +1,9 @@
 "use client";
 
+import { Code, ExternalLink } from "lucide-react";
 import { usePathname } from "next/navigation";
+import { GithubIcon, LinkedinIcon } from "@/components/brand-icons";
 import { siteConfig } from "@/lib/site";
-import { Github, Linkedin, Code, ExternalLink } from "lucide-react";
 
 export function Footer() {
   const pathname = usePathname();
@@ -36,10 +37,26 @@ export function Footer() {
 
           <div className="flex items-center gap-4">
             {[
-              { href: siteConfig.social.github, icon: Github, label: "GitHub" },
-              { href: siteConfig.social.linkedin, icon: Linkedin, label: "LinkedIn" },
-              { href: siteConfig.social.upwork, icon: ExternalLink, label: "Upwork" },
-              { href: siteConfig.social.leetcode, icon: Code, label: "LeetCode" },
+              {
+                href: siteConfig.social.github,
+                icon: GithubIcon,
+                label: "GitHub",
+              },
+              {
+                href: siteConfig.social.linkedin,
+                icon: LinkedinIcon,
+                label: "LinkedIn",
+              },
+              {
+                href: siteConfig.social.upwork,
+                icon: ExternalLink,
+                label: "Upwork",
+              },
+              {
+                href: siteConfig.social.leetcode,
+                icon: Code,
+                label: "LeetCode",
+              },
             ].map(({ href, icon: Icon, label }) => (
               <a
                 key={label}
