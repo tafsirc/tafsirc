@@ -1,6 +1,5 @@
 "use client";
-import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const stats = [
   {
@@ -30,8 +29,31 @@ const stats = [
 ];
 
 export default function LeetCode() {
-  const sectionRef = useRef(null);
-  const isInView = useInView(sectionRef, { once: true, amount: 0.2 });
+  const sectionRef = useRef<HTMLElement>(null);
+  const [isInView, setIsInView] = useState(false);
+
+  useEffect(() => {
+    const section = sectionRef.current;
+    if (!section || typeof IntersectionObserver === "undefined") {
+      setIsInView(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setIsInView(true);
+            observer.disconnect();
+          }
+        }
+      },
+      { threshold: 0.2 },
+    );
+
+    observer.observe(section);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section
@@ -56,12 +78,14 @@ export default function LeetCode() {
       {/* Stats grid — newspaper data box style */}
       <div className="grid grid-cols-2 md:grid-cols-4 gap-px bg-border">
         {stats.map((stat, index) => (
-          <motion.div
+          <div
             key={stat.title}
             className="bg-background p-6"
-            initial={{ opacity: 0, y: 16 }}
-            animate={isInView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.4, delay: index * 0.1 }}
+            style={{
+              opacity: isInView ? 1 : 0,
+              transform: isInView ? "none" : "translateY(16px)",
+              transition: `opacity 400ms ease-out ${index * 100}ms, transform 400ms ease-out ${index * 100}ms`,
+            }}
           >
             {/* Emerald accent top rule */}
             <div
@@ -69,14 +93,15 @@ export default function LeetCode() {
               style={{ backgroundColor: "#34d399" }}
             />
 
-            <motion.p
+            <p
               className="font-serif text-5xl font-black text-foreground leading-none mb-2"
-              initial={{ opacity: 0 }}
-              animate={isInView ? { opacity: 1 } : {}}
-              transition={{ duration: 0.5, delay: 0.2 + index * 0.1 }}
+              style={{
+                opacity: isInView ? 1 : 0,
+                transition: `opacity 500ms ease-out ${200 + index * 100}ms`,
+              }}
             >
               {stat.count}
-            </motion.p>
+            </p>
 
             <p className="text-foreground text-sm font-semibold font-sans mb-1">
               {stat.title}
@@ -85,7 +110,7 @@ export default function LeetCode() {
             <p className="text-muted-foreground text-xs font-sans italic mt-1">
               {stat.note}
             </p>
-          </motion.div>
+          </div>
         ))}
       </div>
 

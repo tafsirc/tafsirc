@@ -3,23 +3,23 @@ import { Inter, Playfair_Display } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { ThemeProvider } from "next-themes";
 import { Footer } from "@/components/footer";
 import { JsonLd } from "@/components/json-ld";
 import { Navbar } from "@/components/navbar";
 import ScrollTracker from "@/components/scroll-tracker";
+import { ThemeProvider } from "@/components/theme-provider";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 
 const inter = Inter({
-  weight: ["300", "400", "500", "600", "700"],
+  weight: ["400", "500", "600", "700"],
   subsets: ["latin"],
   display: "swap",
   variable: "--font-inter",
 });
 
 const playfair = Playfair_Display({
-  weight: ["400", "500", "600", "700", "800", "900"],
+  weight: ["400", "700", "900"],
   subsets: ["latin"],
   display: "swap",
   variable: "--font-playfair",
@@ -86,6 +86,8 @@ const websiteJsonLd = {
   },
 };
 
+const themeInitScript = `(function(){try{var s=localStorage.getItem("theme");var m=window.matchMedia("(prefers-color-scheme: dark)").matches;var t=s==="light"||s==="dark"||s==="system"?s:"dark";var r=t==="system"?(m?"dark":"light"):t;var e=document.documentElement;e.classList.add(r);e.style.colorScheme=r;}catch(e){document.documentElement.classList.add("dark");}})();`;
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -96,8 +98,10 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${playfair.variable} ${inter.className}`}
       >
+        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: applies the saved color theme before paint to prevent flashing */}
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <JsonLd data={[personJsonLd, websiteJsonLd]} />
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+        <ThemeProvider defaultTheme="dark">
           <ScrollTracker />
           <div className="flex flex-col min-h-screen">
             <Navbar />
@@ -109,9 +113,9 @@ export default function RootLayout({
         {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-83RJXW471B"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="google-analytics" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="lazyOnload">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}

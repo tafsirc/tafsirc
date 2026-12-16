@@ -1,16 +1,9 @@
 "use client";
 
-import { Menu } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { MobileNav } from "@/components/mobile-nav";
 import { ModeToggle } from "@/components/mode-toggle";
-import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetClose,
-  SheetContent,
-  SheetTrigger,
-} from "@/components/ui/sheet";
 
 const navLinks = [
   { href: "/#about", label: "About" },
@@ -28,24 +21,26 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-background/95 backdrop-blur-md">
-      {/* Top thin rule */}
       <div className="h-px bg-foreground/40" />
       <div className="h-px bg-foreground/10 mt-[2px]" />
 
       <div className="container flex h-12 items-center px-4 mx-auto">
-        {/* Logo / masthead name */}
-        <Link href="/" className="mr-6 flex items-center group">
+        <Link
+          href="/"
+          prefetch={pathname !== "/"}
+          className="mr-6 flex items-center group"
+        >
           <span className="font-serif text-lg font-bold tracking-tight text-foreground group-hover:text-emerald-400 transition-colors">
             Tafsir C.
           </span>
         </Link>
 
-        {/* Desktop nav — small caps editorial style */}
         <nav className="items-center space-x-1 text-sm hidden md:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
+              prefetch={!link.href.startsWith("/#")}
               className="px-3 py-1 text-muted-foreground hover:text-foreground transition-colors text-[0.7rem] tracking-widest uppercase font-sans border-r border-border/50 last:border-r-0"
             >
               {link.label}
@@ -55,44 +50,10 @@ export function Navbar() {
 
         <div className="ml-auto flex items-center gap-2">
           <ModeToggle />
-          <Sheet>
-            <SheetTrigger asChild>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="md:hidden hover:bg-foreground/5 rounded-none"
-              >
-                <Menu className="h-5 w-5" />
-                <span className="sr-only">Toggle menu</span>
-              </Button>
-            </SheetTrigger>
-            <SheetContent className="w-[280px] border-border bg-background rounded-none">
-              <div className="flex flex-col gap-4 mt-8">
-                <div className="mb-4">
-                  <p className="font-serif text-xl font-bold text-foreground">
-                    Tafsir C.
-                  </p>
-                  <div className="h-px bg-border mt-2" />
-                </div>
-                <nav className="flex flex-col">
-                  {navLinks.map((link) => (
-                    <SheetClose key={link.href} asChild>
-                      <Link
-                        href={link.href}
-                        className="text-[0.7rem] tracking-widest uppercase text-muted-foreground hover:text-foreground py-3 border-b border-border/50 transition-colors font-sans"
-                      >
-                        {link.label}
-                      </Link>
-                    </SheetClose>
-                  ))}
-                </nav>
-              </div>
-            </SheetContent>
-          </Sheet>
+          <MobileNav links={navLinks} />
         </div>
       </div>
 
-      {/* Bottom double rule */}
       <div className="h-px bg-foreground/40" />
       <div className="h-px bg-foreground/10 mt-[2px]" />
     </header>

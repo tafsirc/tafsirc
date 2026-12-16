@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata = createMetadata({
@@ -20,12 +20,15 @@ export default function NotFound() {
         removed.
       </p>
       <div className="mt-8 flex gap-4">
-        <Button asChild>
-          <Link href="/">Back to Home</Link>
-        </Button>
-        <Button asChild variant="outline">
-          <Link href="/projects">View Projects</Link>
-        </Button>
+        <Link href="/" className={buttonVariants()}>
+          Back to Home
+        </Link>
+        <Link
+          href="/projects"
+          className={buttonVariants({ variant: "outline" })}
+        >
+          View Projects
+        </Link>
       </div>
     </div>
   );

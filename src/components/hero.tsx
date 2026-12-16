@@ -1,5 +1,6 @@
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { siteConfig } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export function Hero() {
   const today = new Date().toLocaleDateString("en-US", {
@@ -61,27 +62,28 @@ export function Hero() {
             products that scale.
           </p>
           <div className="flex flex-wrap gap-3 mt-6">
-            <Button
-              asChild
-              className="text-background font-semibold rounded-none transition-colors px-5"
+            <a
+              target="_blank"
+              rel="noopener noreferrer"
+              href="/resume.pdf"
+              className={cn(
+                buttonVariants(),
+                "text-background font-semibold rounded-none transition-colors px-5",
+              )}
               style={{ backgroundColor: "#34d399", color: "#0a0a08" }}
             >
-              <a target="_blank" rel="noopener noreferrer" href="/resume.pdf">
-                View Resume
-              </a>
-            </Button>
-            <Button
-              variant="outline"
-              asChild
-              className="rounded-none border-foreground/30 hover:border-foreground/60 hover:bg-foreground/5 font-semibold px-5"
+              View Resume
+            </a>
+            <a
+              href="/resume.pdf"
+              download="Tafsir_Chowdhury-Software_Engineer_and_Solutions_Architect.pdf"
+              className={cn(
+                buttonVariants({ variant: "outline" }),
+                "rounded-none border-foreground/30 hover:border-foreground/60 hover:bg-foreground/5 font-semibold px-5",
+              )}
             >
-              <a
-                href="/resume.pdf"
-                download="Tafsir_Chowdhury-Software_Engineer_and_Solutions_Architect.pdf"
-              >
-                Download Resume
-              </a>
-            </Button>
+              Download Resume
+            </a>
           </div>
         </div>
 

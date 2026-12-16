@@ -1,8 +1,6 @@
 "use client";
 
-import dynamic from "next/dynamic";
-
-const ClientReOrder = dynamic(() => import("./reorder"), { ssr: false });
+import ClientReOrder from "./reorder";
 
 export function Skills() {
   const skillCategories = [

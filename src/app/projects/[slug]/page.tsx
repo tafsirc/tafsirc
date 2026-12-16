@@ -3,11 +3,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/json-ld";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { projects } from "@/data/projects";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -174,22 +175,28 @@ export default async function ProjectDetailsPage({ params }: PageProps) {
       {/* Links */}
       <div className="flex gap-4 flex-wrap">
         {project.github && (
-          <Button asChild variant="outline">
-            <a href={project.github} target="_blank" rel="noopener noreferrer">
-              View on GitHub
-            </a>
-          </Button>
+          <a
+            href={project.github}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={buttonVariants({ variant: "outline" })}
+          >
+            View on GitHub
+          </a>
         )}
         {project.live && (
-          <Button asChild>
-            <a href={project.live} target="_blank" rel="noopener noreferrer">
-              Live Demo
-            </a>
-          </Button>
+          <a
+            href={project.live}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={cn(buttonVariants())}
+          >
+            Live Demo
+          </a>
         )}
-        <Button asChild variant="ghost">
-          <Link href="/projects">View All Projects</Link>
-        </Button>
+        <Link href="/projects" className={buttonVariants({ variant: "ghost" })}>
+          View All Projects
+        </Link>
       </div>
     </div>
   );

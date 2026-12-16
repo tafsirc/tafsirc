@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -13,6 +13,7 @@ import {
 import { projects } from "@/data/projects";
 import { absoluteUrl, createMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export const metadata = createMetadata({
   title: "All Projects",
@@ -89,33 +90,37 @@ export default function AllProjectsPage() {
             </CardContent>
             <CardFooter className="flex justify-between gap-2">
               {project.github ? (
-                <Button asChild variant="outline" size="sm">
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    GitHub
-                  </a>
-                </Button>
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonVariants({ variant: "outline", size: "sm" })}
+                >
+                  GitHub
+                </a>
               ) : (
                 <Button disabled variant="outline" size="sm">
                   GitHub
                 </Button>
               )}
-              <Button asChild size="sm" variant="outline">
-                <Link href={`/projects/${project.slug}`}>Project Details</Link>
-              </Button>
+              <Link
+                href={`/projects/${project.slug}`}
+                prefetch={false}
+                className={cn(
+                  buttonVariants({ size: "sm", variant: "outline" }),
+                )}
+              >
+                Project Details
+              </Link>
               {project.live ? (
-                <Button asChild size="sm">
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Live Demo
-                  </a>
-                </Button>
+                <a
+                  href={project.live}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={buttonVariants({ size: "sm" })}
+                >
+                  Live Demo
+                </a>
               ) : (
                 <Button disabled size="sm">
                   Live Demo
