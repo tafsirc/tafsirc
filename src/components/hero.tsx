@@ -6,7 +6,7 @@ export function Hero() {
       <div>
         <h1>Hey, I’m Tafsir.</h1>
         <p className="positioning">
-          applied AI, backends, and distributed systems.
+          backends, distributed systems, and applied AI.
         </p>
         <p className="hero-copy">
           I’m a full-stack software engineer and solutions architect. At{" "}
