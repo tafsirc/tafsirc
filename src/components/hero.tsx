@@ -60,7 +60,7 @@ export function Hero() {
           <div className="flex flex-wrap gap-3 mt-6">
             <Button
               asChild
-              className="bg-emerald-DEFAULT text-background font-semibold rounded-none hover:bg-emerald-dim transition-colors px-5"
+              className="text-background font-semibold rounded-none transition-colors px-5"
               style={{ backgroundColor: "#34d399", color: "#0a0a08" }}
             >
               <a target="_blank" href="/resume.pdf">View Resume</a>

@@ -36,10 +36,10 @@ export function Footer() {
 
           <div className="flex items-center gap-4">
             {[
-              { href: "https://github.com/tafsirc", icon: Github, label: "GitHub" },
+              { href: siteConfig.social.github, icon: Github, label: "GitHub" },
               { href: siteConfig.social.linkedin, icon: Linkedin, label: "LinkedIn" },
               { href: siteConfig.social.upwork, icon: ExternalLink, label: "Upwork" },
-              { href: "https://leetcode.com/u/tafsirc", icon: Code, label: "LeetCode" },
+              { href: siteConfig.social.leetcode, icon: Code, label: "LeetCode" },
             ].map(({ href, icon: Icon, label }) => (
               <a
                 key={label}

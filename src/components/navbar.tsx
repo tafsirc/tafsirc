@@ -35,8 +35,7 @@ export function Navbar() {
       <div className="container flex h-12 items-center px-4 mx-auto">
         {/* Logo / masthead name */}
         <Link href="/" className="mr-6 flex items-center group">
-          <span className="font-serif text-lg font-bold tracking-tight text-foreground group-hover:text-emerald-400 transition-colors"
-            style={{ "--tw-text-opacity": 1 } as React.CSSProperties}>
+          <span className="font-serif text-lg font-bold tracking-tight text-foreground group-hover:text-emerald-400 transition-colors">
             Tafsir C.
           </span>
         </Link>
@@ -63,7 +62,7 @@ export function Navbar() {
                 <span className="sr-only">Toggle menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[280px] border-border bg-background rounded-none">
+            <SheetContent className="w-[280px] border-border bg-background rounded-none">
               <div className="flex flex-col gap-4 mt-8">
                 <div className="mb-4">
                   <p className="font-serif text-xl font-bold text-foreground">Tafsir C.</p>

@@ -6,7 +6,6 @@ type CreateMetadataOptions = {
   description: string;
   path?: string;
   keywords?: string[];
-  ogImage?: string;
   noIndex?: boolean;
 };
 
@@ -22,11 +21,9 @@ export function createMetadata({
   description,
   path = "",
   keywords = [],
-  ogImage,
   noIndex = false,
 }: CreateMetadataOptions): Metadata {
   const canonical = absoluteUrl(path);
-  const image = ogImage ?? "/opengraph-image";
 
   return {
     title,
@@ -48,7 +45,7 @@ export function createMetadata({
       description,
       images: [
         {
-          url: image,
+          url: "/opengraph-image",
           width: 1200,
           height: 630,
           alt: title,
@@ -59,7 +56,7 @@ export function createMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [image],
+      images: ["/opengraph-image"],
       creator: "@tafsirc",
     },
     robots: noIndex

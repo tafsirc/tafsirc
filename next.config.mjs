@@ -2,9 +2,7 @@
 const nextConfig = {
   images: {
     remotePatterns: [
-      { hostname: "images.unsplash.com" },
       { hostname: "github.com" },
-      { hostname: "avatars.githubusercontent.com" },
     ],
   },
 };

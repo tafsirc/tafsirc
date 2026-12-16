@@ -1,5 +1,4 @@
 export const siteConfig = {
-  name: "Tafsir Chowdhury",
   role: "Software Engineer & Solutions Architect",
   title: "Tafsir Chowdhury | Software Engineer & Solutions Architect",
   shortTitle: "Tafsir Chowdhury",

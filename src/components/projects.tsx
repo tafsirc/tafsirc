@@ -10,7 +10,7 @@ export function Projects() {
       </div>
 
       <div className="grid md:grid-cols-2 gap-px bg-border">
-        {featuredProjects.map((project, i) => (
+        {featuredProjects.map((project) => (
           <div key={project.slug} className="bg-background p-8 border-b border-border">
             {/* Project Header */}
             <div className="mb-4">

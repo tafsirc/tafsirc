@@ -14,12 +14,9 @@
     --primary-foreground: 40 10% 4%;
     --secondary: 40 6% 12%;
     --secondary-foreground: 40 15% 75%;
-    --muted: 40 6% 12%;
     --muted-foreground: 40 8% 48%;
     --accent: 152 69% 52%;
     --accent-foreground: 40 10% 4%;
-    --destructive: 0 62% 50%;
-    --destructive-foreground: 40 15% 91%;
     --border: 40 6% 14%;
     --input: 40 6% 14%;
     --ring: 152 69% 52%;
@@ -37,12 +34,9 @@
     --primary-foreground: 0 0% 100%;
     --secondary: 40 15% 88%;
     --secondary-foreground: 40 10% 20%;
-    --muted: 40 15% 88%;
     --muted-foreground: 40 8% 48%;
     --accent: 152 60% 38%;
     --accent-foreground: 0 0% 100%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 0 0% 98%;
     --border: 40 12% 82%;
     --input: 40 12% 82%;
     --ring: 152 60% 38%;
@@ -64,10 +58,6 @@
 
 @layer utilities {
   /* Editorial typography utilities */
-  .font-serif {
-    font-family: var(--font-playfair), 'Georgia', 'Times New Roman', serif;
-  }
-
   .drop-cap::first-letter {
     font-family: var(--font-playfair), 'Georgia', serif;
     font-size: 4rem;
@@ -81,10 +71,6 @@
 
   .column-rule {
     border-left: 1px solid hsl(var(--border));
-  }
-
-  .double-rule {
-    border-top: 3px double hsl(var(--border));
   }
 
   .emerald-rule {
@@ -128,28 +114,6 @@
     background: hsl(var(--border));
   }
 
-  .card-editorial {
-    background: hsl(var(--card));
-    border: 1px solid hsl(var(--border));
-  }
-
-  .card-editorial:hover {
-    border-color: hsl(var(--border) / 1.5);
-  }
-
-  .text-emerald {
-    color: #34d399;
-  }
-
-  .border-emerald {
-    border-color: #34d399;
-  }
-
-  .small-caps {
-    font-variant: small-caps;
-    letter-spacing: 0.08em;
-  }
-
   .dateline {
     font-size: 0.7rem;
     letter-spacing: 0.12em;
@@ -175,12 +139,4 @@
     font-family: var(--font-inter), sans-serif;
   }
 
-  @keyframes fade-up {
-    from { opacity: 0; transform: translateY(12px); }
-    to   { opacity: 1; transform: translateY(0); }
-  }
-
-  .animate-fade-up {
-    animation: fade-up 0.5s ease-out forwards;
-  }
 }

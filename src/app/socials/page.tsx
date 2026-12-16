@@ -7,6 +7,7 @@ import {
   Twitter,
   MessageCircle,
   Globe,
+  ChevronRight,
 } from "lucide-react";
 import { siteConfig } from "@/lib/site";
 import Image from "next/image";
@@ -114,19 +115,7 @@ export default function SocialsPage() {
                   <span className="font-medium text-lg">{social.name}</span>
                 </div>
                 <div className="opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-active:opacity-100 group-active:translate-x-0 transition-all duration-300">
-                  <svg
-                    className="w-5 h-5"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 5l7 7-7 7"
-                    />
-                  </svg>
+                  <ChevronRight className="w-5 h-5" />
                 </div>
               </a>
             );

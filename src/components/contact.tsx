@@ -4,16 +4,17 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 
 export function Contact() {
+  const email = siteConfig.author.email;
   const contactInfo = [
-    { label: "Email", value: "tafsircy@gmail.com", href: "mailto:tafsircy@gmail.com" },
+    { label: "Email", value: email, href: `mailto:${email}` },
     { label: "Phone", value: "+880 1983 510532", href: "tel:+8801983510532" },
   ];
 
   const socials = [
-    { label: "GitHub", href: "https://github.com/tafsirc" },
+    { label: "GitHub", href: siteConfig.social.github },
     { label: "LinkedIn", href: siteConfig.social.linkedin },
     { label: "Upwork", href: siteConfig.social.upwork },
-    { label: "LeetCode", href: "https://leetcode.com/u/tafsirc" },
+    { label: "LeetCode", href: siteConfig.social.leetcode },
   ];
 
   return (
@@ -36,17 +37,13 @@ export function Contact() {
             {contactInfo.map(({ label, value, href }) => (
               <div key={label} className="border-b border-border pb-3 last:border-0 last:pb-0">
                 <p className="dateline mb-0.5">{label}</p>
-                {href ? (
-                  <a
-                    href={href}
-                    className="text-foreground text-sm font-semibold font-sans hover:underline underline-offset-2 transition-colors"
-                    style={{ textDecorationColor: "#34d399" }}
-                  >
-                    {value}
-                  </a>
-                ) : (
-                  <p className="text-foreground text-sm font-semibold font-sans">{value}</p>
-                )}
+                <a
+                  href={href}
+                  className="text-foreground text-sm font-semibold font-sans hover:underline underline-offset-2 transition-colors"
+                  style={{ textDecorationColor: "#34d399" }}
+                >
+                  {value}
+                </a>
               </div>
             ))}
           </div>
@@ -71,7 +68,7 @@ export function Contact() {
         <div className="md:col-span-2 bg-background pl-8 pb-8 border-l border-border">
           <p className="section-tag mb-5">Send a Message</p>
 
-          <form className="space-y-4" action="mailto:tafsircy@gmail.com" method="GET">
+          <form className="space-y-4" action={`mailto:${email}`} method="GET">
             <div>
               <label className="dateline block mb-1.5">Your Name</label>
               <Input
